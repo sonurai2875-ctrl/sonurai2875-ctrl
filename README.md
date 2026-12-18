@@ -2,29 +2,49 @@
 
 <p align="center"><strong>CS @ JIIT · C++ · Computer Vision · Game Dev</strong></p>
 
-I like building things you can interact with. Sometimes that means using a webcam to move a cursor. Other times it means figuring out how a game should respond to a single keypress.
+I’m Sonu Rai, a computer science student at JIIT. I like exploring how a hand gesture can control a cursor, how a river changes course, and how a single keypress feels in a [Unity game](https://github.com/sonurai2875-ctrl/Flarpy-Unity).
 
-## Interests
+## Featured work
 
-| | What I’m exploring |
-| :--- | :--- |
-| 🖐️ **Computer vision** | Turning hand movements into clicks and scrolling with [Hand Gesture Mouse Control](https://github.com/sonurai2875-ctrl/hand-gesture-mouse-control). |
-| 🌊 **Machine learning** | Using maps and data to explore how the [Kosi River](https://github.com/sonurai2875-ctrl/kosi-river-migration-prediction) changes course. |
-| 🎮 **Game development** | Experimenting with timing, movement and collisions in [Flarpy Unity](https://github.com/sonurai2875-ctrl/Flarpy-Unity). |
-| 🧩 **Algorithms** | Solving problems on [Codeforces](https://codeforces.com/profile/sonurai2875) and finding uses for data structures in [open source](https://github.com/ManOfDiamond/multi-sport-scoreboard/pull/15). |
+- **[Multi-Sport Scoreboard · Merged PR #15](https://github.com/ManOfDiamond/multi-sport-scoreboard/pull/15)** — I added undo and redo for four sports using polymorphic cloning and two history stacks, then added API regression tests to CI.
+- **[Hand Gesture Mouse Control](https://github.com/sonurai2875-ctrl/hand-gesture-mouse-control)** — I used Python, OpenCV and MediaPipe to turn hand movements and pinches into cursor movements and clicks.
+- **[Kosi River Migration Prediction](https://github.com/sonurai2875-ctrl/kosi-river-migration-prediction)** — I explored river migration with Python, risk classification and interactive maps.
+
+**Hackathons** &nbsp; India Innovates 2026 &nbsp; · &nbsp; FSM Hackathon 4.0
 
 ## Tech stack
 
-**Languages**
+<table align="center">
+  <tr>
+    <td align="center" width="145"><img src="https://skillicons.dev/icons?i=py" width="40" height="40" alt="" /><br /><sub><b>Python</b></sub></td>
+    <td align="center" width="145"><img src="https://skillicons.dev/icons?i=cpp" width="40" height="40" alt="" /><br /><sub><b>C++</b></sub></td>
+    <td align="center" width="145"><img src="https://skillicons.dev/icons?i=java" width="40" height="40" alt="" /><br /><sub><b>Java</b></sub></td>
+    <td align="center" width="145"><img src="https://skillicons.dev/icons?i=cs" width="40" height="40" alt="" /><br /><sub><b>C#</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="145"><img src="https://skillicons.dev/icons?i=js" width="40" height="40" alt="" /><br /><sub><b>JavaScript</b></sub></td>
+    <td align="center" width="145"><img src="https://skillicons.dev/icons?i=c" width="40" height="40" alt="" /><br /><sub><b>C</b></sub></td>
+    <td align="center" width="145"><img src="https://skillicons.dev/icons?i=unity" width="40" height="40" alt="" /><br /><sub><b>Unity</b></sub></td>
+    <td align="center" width="145"><img src="https://skillicons.dev/icons?i=opencv" width="40" height="40" alt="" /><br /><sub><b>OpenCV</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="145"><img src="https://skillicons.dev/icons?i=mysql" width="40" height="40" alt="" /><br /><sub><b>MySQL</b></sub></td>
+    <td align="center" width="145"><img src="https://skillicons.dev/icons?i=git" width="40" height="40" alt="" /><br /><sub><b>Git</b></sub></td>
+    <td align="center" width="145"><img src="https://skillicons.dev/icons?i=vscode" width="40" height="40" alt="" /><br /><sub><b>VS Code</b></sub></td>
+    <td align="center" width="145"><img src="https://skillicons.dev/icons?i=githubactions" width="40" height="40" alt="" /><br /><sub><b>GitHub Actions</b></sub></td>
+  </tr>
+</table>
 
-![C++, Python, Java, C#, JavaScript and C](https://skillicons.dev/icons?i=cpp,py,java,cs,js,c&theme=dark)
+## Interests
 
-**Tools and libraries**
-
-![Unity, OpenCV, MySQL, Git, VS Code and GitHub Actions](https://skillicons.dev/icons?i=unity,opencv,mysql,git,vscode,githubactions&theme=dark)
-
-I’m currently learning how to build web apps with JavaScript and Next.js. Away from the keyboard, I enjoy chess and writing fantasy stories.
+I’m learning JavaScript and Next.js, practicing algorithms on [Codeforces](https://codeforces.com/profile/sonurai2875), and experimenting with game mechanics in Unity.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/sonu-rai-9150763a9/) &nbsp; · &nbsp; [Email](mailto:sonurai2875@gmail.com) &nbsp; · &nbsp; [Codeforces](https://codeforces.com/profile/sonurai2875)
+<p align="center">
+  <a href="https://www.linkedin.com/in/sonu-rai-9150763a9/"><strong>LinkedIn</strong></a>
+  &nbsp; · &nbsp;
+  <a href="mailto:sonurai2875@gmail.com"><strong>sonurai2875@gmail.com</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://codeforces.com/profile/sonurai2875"><strong>Codeforces</strong></a>
+</p>
