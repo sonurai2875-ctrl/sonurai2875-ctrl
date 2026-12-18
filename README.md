@@ -2,7 +2,7 @@
 
 <p align="center"><strong>CS @ JIIT · C++ · Computer Vision · Game Dev</strong></p>
 
-I’m Sonu Rai, a computer science student at JIIT. I like exploring how a hand gesture can control a cursor, how a river changes course, and how a single keypress feels in a [Unity game](https://github.com/sonurai2875-ctrl/Flarpy-Unity).
+I’m Sonu Rai, a computer science student at JIIT.I build C++ engines, computer vision tools, and interactive prototypes in Unity and the browser. Currently contributing to open-source C++ projects and sharpening algorithms.
 
 ## Featured work
 
