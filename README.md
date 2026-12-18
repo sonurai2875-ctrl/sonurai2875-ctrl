@@ -1,32 +1,30 @@
-# Hi there, I'm Sonu Rai 👋
+![Hi, I am Sonu — a pixel-art sunset over the city](./sonu-sunset.png)
 
-🎓 **B.Tech CSE @ JIIT | Aspiring Software Engineer | AI/ML Enthusiast**
+<p align="center"><strong>CS @ JIIT · C++ · Computer Vision · Game Dev</strong></p>
 
-I enjoy building software, solving algorithmic problems, and exploring how technology can solve real-world challenges. I'm currently strengthening my foundations in **Data Structures & Algorithms, software development, and AI/ML** while working on projects that turn ideas into working applications.
+I like building things you can interact with. Sometimes that means using a webcam to move a cursor. Other times it means figuring out how a game should respond to a single keypress.
 
-### 💻 What I'm Working On
-- 🚀 Building projects using C++, Java, Python, and modern development tools
-- 🧠 Exploring Data Structures & Algorithms, graph algorithms, and problem-solving
-- 🤖 Learning and experimenting with AI/ML and computer vision
-- 🎮 Developing interactive experiences with Unity and C#
+## Interests
 
-### 🛠️ Tech Stack
-**Languages:** C++, Java, Python, C#, JavaScript, SQL  
-**Tools & Platforms:** Git, GitHub, VS Code, Unity  
-**Areas of Interest:** Software Engineering, AI/ML, DSA, Computer Vision, Game Development
+| | What I’m exploring |
+| :--- | :--- |
+| 🖐️ **Computer vision** | Turning hand movements into clicks and scrolling with [Hand Gesture Mouse Control](https://github.com/sonurai2875-ctrl/hand-gesture-mouse-control). |
+| 🌊 **Machine learning** | Using maps and data to explore how the [Kosi River](https://github.com/sonurai2875-ctrl/kosi-river-migration-prediction) changes course. |
+| 🎮 **Game development** | Experimenting with timing, movement and collisions in [Flarpy Unity](https://github.com/sonurai2875-ctrl/Flarpy-Unity). |
+| 🧩 **Algorithms** | Solving problems on [Codeforces](https://codeforces.com/profile/sonurai2875) and finding uses for data structures in [open source](https://github.com/ManOfDiamond/multi-sport-scoreboard/pull/15). |
 
-### 🌱 Currently Learning
-- Advanced data structures and algorithm design
-- Database systems and software engineering
-- Practical applications of AI/ML
+## Tech stack
 
-### 📌 Featured Projects
-Check out my repositories to explore my projects, experiments, and learning journey.
+**Languages**
 
-### 📫 Connect With Me
-- 💼 **LinkedIn:** [sonu-rai](https://www.linkedin.com/in/sonu-rai-9150763a9/)
-- 📧 **Email:** [sonurai2875@gmail.com](mailto:sonurai2875@gmail.com)
+![C++, Python, Java, C#, JavaScript and C](https://skillicons.dev/icons?i=cpp,py,java,cs,js,c&theme=dark)
 
----
+**Tools and libraries**
 
-⭐ *Always curious, always building, always learning.*
+![Unity, OpenCV, MySQL, Git, VS Code and GitHub Actions](https://skillicons.dev/icons?i=unity,opencv,mysql,git,vscode,githubactions&theme=dark)
+
+I’m currently learning how to build web apps with JavaScript and Next.js. Away from the keyboard, I enjoy chess and writing fantasy stories.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/sonu-rai-9150763a9/) &nbsp; · &nbsp; [Email](mailto:sonurai2875@gmail.com) &nbsp; · &nbsp; [Codeforces](https://codeforces.com/profile/sonurai2875)
