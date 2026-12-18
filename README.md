@@ -48,3 +48,7 @@ I’m learning JavaScript and Next.js, practicing algorithms on [Codeforces](htt
   &nbsp; · &nbsp;
   <a href="https://codeforces.com/profile/sonurai2875"><strong>Codeforces</strong></a>
 </p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=sonurai2875-ctrl&label=Profile+views&color=30363d&style=flat-square" alt="Profile views" />
+</p>
